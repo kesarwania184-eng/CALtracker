@@ -1,0 +1,2215 @@
+{
+  "dataset_version": "dishes-0.1",
+  "updated": "2026-10-31",
+  "notice": "Typical per-serving values for finished dishes. Approximate; fiber not available.",
+  "dishes": [
+    {
+      "id": "roti_whole_wheat",
+      "name": "Roti (Whole Wheat)",
+      "category": "Staple",
+      "diet": "Vegetarian",
+      "serving": "1 piece (40g)",
+      "serving_grams": 40.0,
+      "per_serving": {
+        "kcal": 120.0,
+        "protein_g": 3.5,
+        "carbs_g": 22.0,
+        "fat_g": 1.5,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 300.0,
+        "protein_g": 8.8,
+        "carbs_g": 55.0,
+        "fat_g": 3.8,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "rice_white_cooked",
+      "name": "Rice (White, Cooked)",
+      "category": "Staple",
+      "diet": "Vegetarian",
+      "serving": "1 cup (150g)",
+      "serving_grams": 150.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 4.0,
+        "carbs_g": 45.0,
+        "fat_g": 0.5,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 133.3,
+        "protein_g": 2.7,
+        "carbs_g": 30.0,
+        "fat_g": 0.3,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "dal_tadka",
+      "name": "Dal Tadka",
+      "category": "Lentil Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 180.0,
+        "protein_g": 9.0,
+        "carbs_g": 20.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 90.0,
+        "protein_g": 4.5,
+        "carbs_g": 10.0,
+        "fat_g": 4.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "chole_masala",
+      "name": "Chole Masala",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 220.0,
+        "protein_g": 8.0,
+        "carbs_g": 30.0,
+        "fat_g": 9.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 110.0,
+        "protein_g": 4.0,
+        "carbs_g": 15.0,
+        "fat_g": 4.5,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "butter_chicken",
+      "name": "Butter Chicken",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 350.0,
+        "protein_g": 20.0,
+        "carbs_g": 10.0,
+        "fat_g": 25.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 175.0,
+        "protein_g": 10.0,
+        "carbs_g": 5.0,
+        "fat_g": 12.5,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "pani_puri",
+      "name": "Pani Puri",
+      "category": "Snack",
+      "diet": "Vegetarian",
+      "serving": "6 pieces (120g)",
+      "serving_grams": 120.0,
+      "per_serving": {
+        "kcal": 150.0,
+        "protein_g": 3.0,
+        "carbs_g": 25.0,
+        "fat_g": 5.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 125.0,
+        "protein_g": 2.5,
+        "carbs_g": 20.8,
+        "fat_g": 4.2,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "samosa",
+      "name": "Samosa",
+      "category": "Snack",
+      "diet": "Vegetarian",
+      "serving": "1 piece (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 260.0,
+        "protein_g": 4.0,
+        "carbs_g": 30.0,
+        "fat_g": 14.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 260.0,
+        "protein_g": 4.0,
+        "carbs_g": 30.0,
+        "fat_g": 14.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "idli",
+      "name": "Idli",
+      "category": "Breakfast",
+      "diet": "Vegetarian",
+      "serving": "2 pieces (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 140.0,
+        "protein_g": 4.0,
+        "carbs_g": 28.0,
+        "fat_g": 1.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 140.0,
+        "protein_g": 4.0,
+        "carbs_g": 28.0,
+        "fat_g": 1.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "dosa_plain",
+      "name": "Dosa (Plain)",
+      "category": "Breakfast",
+      "diet": "Vegetarian",
+      "serving": "1 piece (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 160.0,
+        "protein_g": 4.0,
+        "carbs_g": 30.0,
+        "fat_g": 2.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 160.0,
+        "protein_g": 4.0,
+        "carbs_g": 30.0,
+        "fat_g": 2.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "masala_dosa",
+      "name": "Masala Dosa",
+      "category": "Breakfast",
+      "diet": "Vegetarian",
+      "serving": "1 piece (150g)",
+      "serving_grams": 150.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 6.0,
+        "carbs_g": 40.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 166.7,
+        "protein_g": 4.0,
+        "carbs_g": 26.7,
+        "fat_g": 5.3,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "poha",
+      "name": "Poha",
+      "category": "Breakfast",
+      "diet": "Vegetarian",
+      "serving": "1 plate (150g)",
+      "serving_grams": 150.0,
+      "per_serving": {
+        "kcal": 180.0,
+        "protein_g": 4.0,
+        "carbs_g": 30.0,
+        "fat_g": 5.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 120.0,
+        "protein_g": 2.7,
+        "carbs_g": 20.0,
+        "fat_g": 3.3,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "paratha_plain",
+      "name": "Paratha (Plain)",
+      "category": "Staple",
+      "diet": "Vegetarian",
+      "serving": "1 piece (80g)",
+      "serving_grams": 80.0,
+      "per_serving": {
+        "kcal": 220.0,
+        "protein_g": 5.0,
+        "carbs_g": 30.0,
+        "fat_g": 9.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 275.0,
+        "protein_g": 6.2,
+        "carbs_g": 37.5,
+        "fat_g": 11.2,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "aloo_paratha",
+      "name": "Aloo Paratha",
+      "category": "Breakfast",
+      "diet": "Vegetarian",
+      "serving": "1 piece (120g)",
+      "serving_grams": 120.0,
+      "per_serving": {
+        "kcal": 280.0,
+        "protein_g": 6.0,
+        "carbs_g": 40.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 233.3,
+        "protein_g": 5.0,
+        "carbs_g": 33.3,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "chicken_biryani",
+      "name": "Chicken Biryani",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "1 plate (250g)",
+      "serving_grams": 250.0,
+      "per_serving": {
+        "kcal": 400.0,
+        "protein_g": 20.0,
+        "carbs_g": 50.0,
+        "fat_g": 15.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 160.0,
+        "protein_g": 8.0,
+        "carbs_g": 20.0,
+        "fat_g": 6.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "vegetable_biryani",
+      "name": "Vegetable Biryani",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 plate (250g)",
+      "serving_grams": 250.0,
+      "per_serving": {
+        "kcal": 300.0,
+        "protein_g": 8.0,
+        "carbs_g": 50.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 120.0,
+        "protein_g": 3.2,
+        "carbs_g": 20.0,
+        "fat_g": 3.2,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "pav_bhaji",
+      "name": "Pav Bhaji",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 plate (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 6.0,
+        "carbs_g": 35.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 125.0,
+        "protein_g": 3.0,
+        "carbs_g": 17.5,
+        "fat_g": 5.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "rajma_masala",
+      "name": "Rajma Masala",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 8.0,
+        "carbs_g": 30.0,
+        "fat_g": 6.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 100.0,
+        "protein_g": 4.0,
+        "carbs_g": 15.0,
+        "fat_g": 3.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "palak_paneer",
+      "name": "Palak Paneer",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 10.0,
+        "carbs_g": 15.0,
+        "fat_g": 18.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 125.0,
+        "protein_g": 5.0,
+        "carbs_g": 7.5,
+        "fat_g": 9.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "paneer_butter_masala",
+      "name": "Paneer Butter Masala",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 300.0,
+        "protein_g": 12.0,
+        "carbs_g": 15.0,
+        "fat_g": 22.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 150.0,
+        "protein_g": 6.0,
+        "carbs_g": 7.5,
+        "fat_g": 11.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "fish_curry_rohu",
+      "name": "Fish Curry (Rohu)",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 220.0,
+        "protein_g": 18.0,
+        "carbs_g": 8.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 110.0,
+        "protein_g": 9.0,
+        "carbs_g": 4.0,
+        "fat_g": 6.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "mutton_rogan_josh",
+      "name": "Mutton Rogan Josh",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 350.0,
+        "protein_g": 20.0,
+        "carbs_g": 10.0,
+        "fat_g": 25.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 175.0,
+        "protein_g": 10.0,
+        "carbs_g": 5.0,
+        "fat_g": 12.5,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "vada_pav",
+      "name": "Vada Pav",
+      "category": "Snack",
+      "diet": "Vegetarian",
+      "serving": "1 piece (120g)",
+      "serving_grams": 120.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 5.0,
+        "carbs_g": 35.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 208.3,
+        "protein_g": 4.2,
+        "carbs_g": 29.2,
+        "fat_g": 8.3,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "dhokla",
+      "name": "Dhokla",
+      "category": "Snack",
+      "diet": "Vegetarian",
+      "serving": "2 pieces (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 150.0,
+        "protein_g": 5.0,
+        "carbs_g": 25.0,
+        "fat_g": 4.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 150.0,
+        "protein_g": 5.0,
+        "carbs_g": 25.0,
+        "fat_g": 4.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "upma",
+      "name": "Upma",
+      "category": "Breakfast",
+      "diet": "Vegetarian",
+      "serving": "1 plate (150g)",
+      "serving_grams": 150.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 5.0,
+        "carbs_g": 35.0,
+        "fat_g": 5.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 133.3,
+        "protein_g": 3.3,
+        "carbs_g": 23.3,
+        "fat_g": 3.3,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "bhel_puri",
+      "name": "Bhel Puri",
+      "category": "Snack",
+      "diet": "Vegetarian",
+      "serving": "1 plate (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 180.0,
+        "protein_g": 4.0,
+        "carbs_g": 30.0,
+        "fat_g": 6.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 180.0,
+        "protein_g": 4.0,
+        "carbs_g": 30.0,
+        "fat_g": 6.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "tandoori_chicken",
+      "name": "Tandoori Chicken",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "1 piece (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 20.0,
+        "carbs_g": 2.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 200.0,
+        "protein_g": 20.0,
+        "carbs_g": 2.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "chicken_tikka",
+      "name": "Chicken Tikka",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "4 pieces (120g)",
+      "serving_grams": 120.0,
+      "per_serving": {
+        "kcal": 220.0,
+        "protein_g": 22.0,
+        "carbs_g": 5.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 183.3,
+        "protein_g": 18.3,
+        "carbs_g": 4.2,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "vegetable_pulao",
+      "name": "Vegetable Pulao",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 plate (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 6.0,
+        "carbs_g": 40.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 125.0,
+        "protein_g": 3.0,
+        "carbs_g": 20.0,
+        "fat_g": 4.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "naan",
+      "name": "Naan",
+      "category": "Staple",
+      "diet": "Vegetarian",
+      "serving": "1 piece (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 300.0,
+        "protein_g": 7.0,
+        "carbs_g": 50.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 300.0,
+        "protein_g": 7.0,
+        "carbs_g": 50.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "butter_naan",
+      "name": "Butter Naan",
+      "category": "Staple",
+      "diet": "Vegetarian",
+      "serving": "1 piece (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 350.0,
+        "protein_g": 7.0,
+        "carbs_g": 50.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 350.0,
+        "protein_g": 7.0,
+        "carbs_g": 50.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "sambar",
+      "name": "Sambar",
+      "category": "Lentil Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 150.0,
+        "protein_g": 6.0,
+        "carbs_g": 20.0,
+        "fat_g": 5.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 75.0,
+        "protein_g": 3.0,
+        "carbs_g": 10.0,
+        "fat_g": 2.5,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "rasam",
+      "name": "Rasam",
+      "category": "Soup",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 80.0,
+        "protein_g": 2.0,
+        "carbs_g": 15.0,
+        "fat_g": 2.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 40.0,
+        "protein_g": 1.0,
+        "carbs_g": 7.5,
+        "fat_g": 1.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "aloo_gobi",
+      "name": "Aloo Gobi",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 180.0,
+        "protein_g": 4.0,
+        "carbs_g": 25.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 90.0,
+        "protein_g": 2.0,
+        "carbs_g": 12.5,
+        "fat_g": 4.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "baingan_bharta",
+      "name": "Baingan Bharta",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 150.0,
+        "protein_g": 3.0,
+        "carbs_g": 20.0,
+        "fat_g": 7.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 75.0,
+        "protein_g": 1.5,
+        "carbs_g": 10.0,
+        "fat_g": 3.5,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "prawn_curry",
+      "name": "Prawn Curry",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 18.0,
+        "carbs_g": 10.0,
+        "fat_g": 15.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 125.0,
+        "protein_g": 9.0,
+        "carbs_g": 5.0,
+        "fat_g": 7.5,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "egg_curry",
+      "name": "Egg Curry",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 12.0,
+        "carbs_g": 15.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 100.0,
+        "protein_g": 6.0,
+        "carbs_g": 7.5,
+        "fat_g": 5.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "chana_chaat",
+      "name": "Chana Chaat",
+      "category": "Snack",
+      "diet": "Vegetarian",
+      "serving": "1 plate (150g)",
+      "serving_grams": 150.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 7.0,
+        "carbs_g": 30.0,
+        "fat_g": 6.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 133.3,
+        "protein_g": 4.7,
+        "carbs_g": 20.0,
+        "fat_g": 4.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "medu_vada",
+      "name": "Medu Vada",
+      "category": "Breakfast",
+      "diet": "Vegetarian",
+      "serving": "2 pieces (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 180.0,
+        "protein_g": 5.0,
+        "carbs_g": 25.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 180.0,
+        "protein_g": 5.0,
+        "carbs_g": 25.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "misal_pav",
+      "name": "Misal Pav",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 plate (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 8.0,
+        "carbs_g": 35.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 125.0,
+        "protein_g": 4.0,
+        "carbs_g": 17.5,
+        "fat_g": 5.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "kheer",
+      "name": "Kheer",
+      "category": "Dessert",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (150g)",
+      "serving_grams": 150.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 5.0,
+        "carbs_g": 30.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 133.3,
+        "protein_g": 3.3,
+        "carbs_g": 20.0,
+        "fat_g": 5.3,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "gulab_jamun",
+      "name": "Gulab Jamun",
+      "category": "Dessert",
+      "diet": "Vegetarian",
+      "serving": "2 pieces (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 300.0,
+        "protein_g": 4.0,
+        "carbs_g": 50.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 300.0,
+        "protein_g": 4.0,
+        "carbs_g": 50.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "jalebi",
+      "name": "Jalebi",
+      "category": "Dessert",
+      "diet": "Vegetarian",
+      "serving": "2 pieces (80g)",
+      "serving_grams": 80.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 3.0,
+        "carbs_g": 45.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 312.5,
+        "protein_g": 3.8,
+        "carbs_g": 56.2,
+        "fat_g": 12.5,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "coconut_chutney",
+      "name": "Coconut Chutney",
+      "category": "Condiment",
+      "diet": "Vegetarian",
+      "serving": "2 tbsp (30g)",
+      "serving_grams": 30.0,
+      "per_serving": {
+        "kcal": 60.0,
+        "protein_g": 1.0,
+        "carbs_g": 5.0,
+        "fat_g": 5.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 200.0,
+        "protein_g": 3.3,
+        "carbs_g": 16.7,
+        "fat_g": 16.7,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "mint_chutney",
+      "name": "Mint Chutney",
+      "category": "Condiment",
+      "diet": "Vegetarian",
+      "serving": "2 tbsp (30g)",
+      "serving_grams": 30.0,
+      "per_serving": {
+        "kcal": 40.0,
+        "protein_g": 1.0,
+        "carbs_g": 5.0,
+        "fat_g": 2.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 133.3,
+        "protein_g": 3.3,
+        "carbs_g": 16.7,
+        "fat_g": 6.7,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "tamarind_chutney",
+      "name": "Tamarind Chutney",
+      "category": "Condiment",
+      "diet": "Vegetarian",
+      "serving": "2 tbsp (30g)",
+      "serving_grams": 30.0,
+      "per_serving": {
+        "kcal": 60.0,
+        "protein_g": 0.5,
+        "carbs_g": 15.0,
+        "fat_g": 0.5,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 200.0,
+        "protein_g": 1.7,
+        "carbs_g": 50.0,
+        "fat_g": 1.7,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "biryani_masala",
+      "name": "Biryani Masala",
+      "category": "Spice Mix",
+      "diet": "Vegetarian",
+      "serving": "1 tsp (5g)",
+      "serving_grams": 5.0,
+      "per_serving": {
+        "kcal": 15.0,
+        "protein_g": 0.5,
+        "carbs_g": 3.0,
+        "fat_g": 0.5,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 300.0,
+        "protein_g": 10.0,
+        "carbs_g": 60.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "garam_masala",
+      "name": "Garam Masala",
+      "category": "Spice Mix",
+      "diet": "Vegetarian",
+      "serving": "1 tsp (5g)",
+      "serving_grams": 5.0,
+      "per_serving": {
+        "kcal": 10.0,
+        "protein_g": 0.5,
+        "carbs_g": 2.0,
+        "fat_g": 0.5,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 200.0,
+        "protein_g": 10.0,
+        "carbs_g": 40.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "mango_pickle",
+      "name": "Mango Pickle",
+      "category": "Condiment",
+      "diet": "Vegetarian",
+      "serving": "1 tbsp (15g)",
+      "serving_grams": 15.0,
+      "per_serving": {
+        "kcal": 30.0,
+        "protein_g": 0.5,
+        "carbs_g": 5.0,
+        "fat_g": 2.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 200.0,
+        "protein_g": 3.3,
+        "carbs_g": 33.3,
+        "fat_g": 13.3,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "papad",
+      "name": "Papad",
+      "category": "Snack",
+      "diet": "Vegetarian",
+      "serving": "1 piece (15g)",
+      "serving_grams": 15.0,
+      "per_serving": {
+        "kcal": 50.0,
+        "protein_g": 2.0,
+        "carbs_g": 6.0,
+        "fat_g": 2.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 333.3,
+        "protein_g": 13.3,
+        "carbs_g": 40.0,
+        "fat_g": 13.3,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "raita",
+      "name": "Raita",
+      "category": "Side Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 80.0,
+        "protein_g": 3.0,
+        "carbs_g": 10.0,
+        "fat_g": 3.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 80.0,
+        "protein_g": 3.0,
+        "carbs_g": 10.0,
+        "fat_g": 3.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "vegetable_korma",
+      "name": "Vegetable Korma",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 220.0,
+        "protein_g": 6.0,
+        "carbs_g": 25.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 110.0,
+        "protein_g": 3.0,
+        "carbs_g": 12.5,
+        "fat_g": 6.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "chicken_korma",
+      "name": "Chicken Korma",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 300.0,
+        "protein_g": 18.0,
+        "carbs_g": 15.0,
+        "fat_g": 18.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 150.0,
+        "protein_g": 9.0,
+        "carbs_g": 7.5,
+        "fat_g": 9.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "bhindi_masala",
+      "name": "Bhindi Masala",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 180.0,
+        "protein_g": 4.0,
+        "carbs_g": 20.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 90.0,
+        "protein_g": 2.0,
+        "carbs_g": 10.0,
+        "fat_g": 5.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "dahi_vada",
+      "name": "Dahi Vada",
+      "category": "Snack",
+      "diet": "Vegetarian",
+      "serving": "2 pieces (150g)",
+      "serving_grams": 150.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 6.0,
+        "carbs_g": 25.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 133.3,
+        "protein_g": 4.0,
+        "carbs_g": 16.7,
+        "fat_g": 6.7,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "pongal",
+      "name": "Pongal",
+      "category": "Breakfast",
+      "diet": "Vegetarian",
+      "serving": "1 plate (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 220.0,
+        "protein_g": 6.0,
+        "carbs_g": 35.0,
+        "fat_g": 7.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 110.0,
+        "protein_g": 3.0,
+        "carbs_g": 17.5,
+        "fat_g": 3.5,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "kesari",
+      "name": "Kesari",
+      "category": "Dessert",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 3.0,
+        "carbs_g": 30.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 200.0,
+        "protein_g": 3.0,
+        "carbs_g": 30.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "sev_puri",
+      "name": "Sev Puri",
+      "category": "Snack",
+      "diet": "Vegetarian",
+      "serving": "6 pieces (120g)",
+      "serving_grams": 120.0,
+      "per_serving": {
+        "kcal": 180.0,
+        "protein_g": 4.0,
+        "carbs_g": 25.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 150.0,
+        "protein_g": 3.3,
+        "carbs_g": 20.8,
+        "fat_g": 6.7,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "chicken_65",
+      "name": "Chicken 65",
+      "category": "Snack",
+      "diet": "Non-Vegetarian",
+      "serving": "4 pieces (120g)",
+      "serving_grams": 120.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 18.0,
+        "carbs_g": 10.0,
+        "fat_g": 15.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 208.3,
+        "protein_g": 15.0,
+        "carbs_g": 8.3,
+        "fat_g": 12.5,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "mysore_pak",
+      "name": "Mysore Pak",
+      "category": "Dessert",
+      "diet": "Vegetarian",
+      "serving": "1 piece (50g)",
+      "serving_grams": 50.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 3.0,
+        "carbs_g": 25.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 400.0,
+        "protein_g": 6.0,
+        "carbs_g": 50.0,
+        "fat_g": 24.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "puri",
+      "name": "Puri",
+      "category": "Staple",
+      "diet": "Vegetarian",
+      "serving": "2 pieces (80g)",
+      "serving_grams": 80.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 4.0,
+        "carbs_g": 25.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 250.0,
+        "protein_g": 5.0,
+        "carbs_g": 31.2,
+        "fat_g": 12.5,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "aloo_tikki",
+      "name": "Aloo Tikki",
+      "category": "Snack",
+      "diet": "Vegetarian",
+      "serving": "2 pieces (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 4.0,
+        "carbs_g": 30.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 200.0,
+        "protein_g": 4.0,
+        "carbs_g": 30.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "methi_thepla",
+      "name": "Methi Thepla",
+      "category": "Snack",
+      "diet": "Vegetarian",
+      "serving": "2 pieces (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 220.0,
+        "protein_g": 5.0,
+        "carbs_g": 30.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 220.0,
+        "protein_g": 5.0,
+        "carbs_g": 30.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "kadhi",
+      "name": "Kadhi",
+      "category": "Lentil Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 150.0,
+        "protein_g": 5.0,
+        "carbs_g": 20.0,
+        "fat_g": 6.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 75.0,
+        "protein_g": 2.5,
+        "carbs_g": 10.0,
+        "fat_g": 3.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "pakora",
+      "name": "Pakora",
+      "category": "Snack",
+      "diet": "Vegetarian",
+      "serving": "4 pieces (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 4.0,
+        "carbs_g": 25.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 200.0,
+        "protein_g": 4.0,
+        "carbs_g": 25.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "vegetable_samosa",
+      "name": "Vegetable Samosa",
+      "category": "Snack",
+      "diet": "Vegetarian",
+      "serving": "1 piece (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 4.0,
+        "carbs_g": 30.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 250.0,
+        "protein_g": 4.0,
+        "carbs_g": 30.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "mutton_biryani",
+      "name": "Mutton Biryani",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "1 plate (250g)",
+      "serving_grams": 250.0,
+      "per_serving": {
+        "kcal": 420.0,
+        "protein_g": 22.0,
+        "carbs_g": 50.0,
+        "fat_g": 18.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 168.0,
+        "protein_g": 8.8,
+        "carbs_g": 20.0,
+        "fat_g": 7.2,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "fish_fry_pomfret",
+      "name": "Fish Fry (Pomfret)",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "1 piece (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 220.0,
+        "protein_g": 18.0,
+        "carbs_g": 5.0,
+        "fat_g": 14.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 220.0,
+        "protein_g": 18.0,
+        "carbs_g": 5.0,
+        "fat_g": 14.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "chicken_curry",
+      "name": "Chicken Curry",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 280.0,
+        "protein_g": 20.0,
+        "carbs_g": 10.0,
+        "fat_g": 18.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 140.0,
+        "protein_g": 10.0,
+        "carbs_g": 5.0,
+        "fat_g": 9.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "palak_dal",
+      "name": "Palak Dal",
+      "category": "Lentil Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 180.0,
+        "protein_g": 8.0,
+        "carbs_g": 20.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 90.0,
+        "protein_g": 4.0,
+        "carbs_g": 10.0,
+        "fat_g": 4.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "gajar_halwa",
+      "name": "Gajar Halwa",
+      "category": "Dessert",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 4.0,
+        "carbs_g": 35.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 250.0,
+        "protein_g": 4.0,
+        "carbs_g": 35.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "rasgulla",
+      "name": "Rasgulla",
+      "category": "Dessert",
+      "diet": "Vegetarian",
+      "serving": "2 pieces (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 5.0,
+        "carbs_g": 35.0,
+        "fat_g": 6.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 200.0,
+        "protein_g": 5.0,
+        "carbs_g": 35.0,
+        "fat_g": 6.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "chole_bhature",
+      "name": "Chole Bhature",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 plate (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 400.0,
+        "protein_g": 10.0,
+        "carbs_g": 50.0,
+        "fat_g": 20.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 200.0,
+        "protein_g": 5.0,
+        "carbs_g": 25.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "uttapam",
+      "name": "Uttapam",
+      "category": "Breakfast",
+      "diet": "Vegetarian",
+      "serving": "1 piece (150g)",
+      "serving_grams": 150.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 5.0,
+        "carbs_g": 35.0,
+        "fat_g": 6.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 133.3,
+        "protein_g": 3.3,
+        "carbs_g": 23.3,
+        "fat_g": 4.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "kachori",
+      "name": "Kachori",
+      "category": "Snack",
+      "diet": "Vegetarian",
+      "serving": "1 piece (80g)",
+      "serving_grams": 80.0,
+      "per_serving": {
+        "kcal": 220.0,
+        "protein_g": 4.0,
+        "carbs_g": 25.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 275.0,
+        "protein_g": 5.0,
+        "carbs_g": 31.2,
+        "fat_g": 15.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "vegetable_fried_rice",
+      "name": "Vegetable Fried Rice",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 plate (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 220.0,
+        "protein_g": 5.0,
+        "carbs_g": 40.0,
+        "fat_g": 6.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 110.0,
+        "protein_g": 2.5,
+        "carbs_g": 20.0,
+        "fat_g": 3.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "egg_bhurji",
+      "name": "Egg Bhurji",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "1 plate (150g)",
+      "serving_grams": 150.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 12.0,
+        "carbs_g": 10.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 133.3,
+        "protein_g": 8.0,
+        "carbs_g": 6.7,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "paneer_tikka",
+      "name": "Paneer Tikka",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "4 pieces (120g)",
+      "serving_grams": 120.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 12.0,
+        "carbs_g": 10.0,
+        "fat_g": 18.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 208.3,
+        "protein_g": 10.0,
+        "carbs_g": 8.3,
+        "fat_g": 15.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "shahi_paneer",
+      "name": "Shahi Paneer",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 300.0,
+        "protein_g": 12.0,
+        "carbs_g": 15.0,
+        "fat_g": 20.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 150.0,
+        "protein_g": 6.0,
+        "carbs_g": 7.5,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "mutton_curry",
+      "name": "Mutton Curry",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 350.0,
+        "protein_g": 20.0,
+        "carbs_g": 10.0,
+        "fat_g": 25.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 175.0,
+        "protein_g": 10.0,
+        "carbs_g": 5.0,
+        "fat_g": 12.5,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "pesarattu",
+      "name": "Pesarattu",
+      "category": "Breakfast",
+      "diet": "Vegetarian",
+      "serving": "1 piece (150g)",
+      "serving_grams": 150.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 6.0,
+        "carbs_g": 30.0,
+        "fat_g": 7.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 133.3,
+        "protein_g": 4.0,
+        "carbs_g": 20.0,
+        "fat_g": 4.7,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "sabudana_khichdi",
+      "name": "Sabudana Khichdi",
+      "category": "Breakfast",
+      "diet": "Vegetarian",
+      "serving": "1 plate (150g)",
+      "serving_grams": 150.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 3.0,
+        "carbs_g": 40.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 166.7,
+        "protein_g": 2.0,
+        "carbs_g": 26.7,
+        "fat_g": 6.7,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "aloo_matar",
+      "name": "Aloo Matar",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 180.0,
+        "protein_g": 5.0,
+        "carbs_g": 25.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 90.0,
+        "protein_g": 2.5,
+        "carbs_g": 12.5,
+        "fat_g": 4.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "keema_pav",
+      "name": "Keema Pav",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "1 plate (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 350.0,
+        "protein_g": 18.0,
+        "carbs_g": 35.0,
+        "fat_g": 15.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 175.0,
+        "protein_g": 9.0,
+        "carbs_g": 17.5,
+        "fat_g": 7.5,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "rava_idli",
+      "name": "Rava Idli",
+      "category": "Breakfast",
+      "diet": "Vegetarian",
+      "serving": "2 pieces (100g)",
+      "serving_grams": 100.0,
+      "per_serving": {
+        "kcal": 150.0,
+        "protein_g": 4.0,
+        "carbs_g": 25.0,
+        "fat_g": 4.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 150.0,
+        "protein_g": 4.0,
+        "carbs_g": 25.0,
+        "fat_g": 4.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "barfi",
+      "name": "Barfi",
+      "category": "Dessert",
+      "diet": "Vegetarian",
+      "serving": "1 piece (50g)",
+      "serving_grams": 50.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 4.0,
+        "carbs_g": 25.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 400.0,
+        "protein_g": 8.0,
+        "carbs_g": 50.0,
+        "fat_g": 20.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "veg_hakka_noodles",
+      "name": "Veg Hakka Noodles",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 plate (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 6.0,
+        "carbs_g": 40.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 125.0,
+        "protein_g": 3.0,
+        "carbs_g": 20.0,
+        "fat_g": 4.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "chicken_fried_rice",
+      "name": "Chicken Fried Rice",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "1 plate (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 300.0,
+        "protein_g": 15.0,
+        "carbs_g": 40.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 150.0,
+        "protein_g": 7.5,
+        "carbs_g": 20.0,
+        "fat_g": 5.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "tandoori_roti",
+      "name": "Tandoori Roti",
+      "category": "Staple",
+      "diet": "Vegetarian",
+      "serving": "1 piece (50g)",
+      "serving_grams": 50.0,
+      "per_serving": {
+        "kcal": 150.0,
+        "protein_g": 4.0,
+        "carbs_g": 25.0,
+        "fat_g": 2.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 300.0,
+        "protein_g": 8.0,
+        "carbs_g": 50.0,
+        "fat_g": 4.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "mushroom_masala",
+      "name": "Mushroom Masala",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 180.0,
+        "protein_g": 5.0,
+        "carbs_g": 20.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 90.0,
+        "protein_g": 2.5,
+        "carbs_g": 10.0,
+        "fat_g": 5.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "lauki_sabzi",
+      "name": "Lauki Sabzi",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 120.0,
+        "protein_g": 3.0,
+        "carbs_g": 15.0,
+        "fat_g": 5.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 60.0,
+        "protein_g": 1.5,
+        "carbs_g": 7.5,
+        "fat_g": 2.5,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "prawn_fry",
+      "name": "Prawn Fry",
+      "category": "Main Dish",
+      "diet": "Non-Vegetarian",
+      "serving": "4 pieces (120g)",
+      "serving_grams": 120.0,
+      "per_serving": {
+        "kcal": 220.0,
+        "protein_g": 18.0,
+        "carbs_g": 5.0,
+        "fat_g": 14.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 183.3,
+        "protein_g": 15.0,
+        "carbs_g": 4.2,
+        "fat_g": 11.7,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "seviyan_kheer",
+      "name": "Seviyan Kheer",
+      "category": "Dessert",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (150g)",
+      "serving_grams": 150.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 5.0,
+        "carbs_g": 30.0,
+        "fat_g": 8.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 133.3,
+        "protein_g": 3.3,
+        "carbs_g": 20.0,
+        "fat_g": 5.3,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "aloo_puri",
+      "name": "Aloo Puri",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 plate (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 300.0,
+        "protein_g": 6.0,
+        "carbs_g": 40.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 150.0,
+        "protein_g": 3.0,
+        "carbs_g": 20.0,
+        "fat_g": 6.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "egg_paratha",
+      "name": "Egg Paratha",
+      "category": "Breakfast",
+      "diet": "Non-Vegetarian",
+      "serving": "1 piece (120g)",
+      "serving_grams": 120.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 8.0,
+        "carbs_g": 30.0,
+        "fat_g": 12.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 208.3,
+        "protein_g": 6.7,
+        "carbs_g": 25.0,
+        "fat_g": 10.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "vegetable_upma",
+      "name": "Vegetable Upma",
+      "category": "Breakfast",
+      "diet": "Vegetarian",
+      "serving": "1 plate (150g)",
+      "serving_grams": 150.0,
+      "per_serving": {
+        "kcal": 200.0,
+        "protein_g": 5.0,
+        "carbs_g": 35.0,
+        "fat_g": 6.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 133.3,
+        "protein_g": 3.3,
+        "carbs_g": 23.3,
+        "fat_g": 4.0,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    },
+    {
+      "id": "matar_paneer",
+      "name": "Matar Paneer",
+      "category": "Main Dish",
+      "diet": "Vegetarian",
+      "serving": "1 bowl (200g)",
+      "serving_grams": 200.0,
+      "per_serving": {
+        "kcal": 250.0,
+        "protein_g": 12.0,
+        "carbs_g": 15.0,
+        "fat_g": 15.0,
+        "fiber_g": null
+      },
+      "per_100g": {
+        "kcal": 125.0,
+        "protein_g": 6.0,
+        "carbs_g": 7.5,
+        "fat_g": 7.5,
+        "fiber_g": null
+      },
+      "source": "indian_food_nutrition_dataset.csv from a Kaggle dataset (title, author and license not yet recorded); values look rounded/approximate"
+    }
+  ]
+}

@@ -1,0 +1,1533 @@
+{
+  "dataset_version": "user-0.1",
+  "updated": "2026-10-31",
+  "notice": "Mixed values: the 15 original foods are illustrative; the rest come from a Kaggle dataset whose title, author and license are not yet recorded. Verify before public use.",
+  "ingredients": [
+    {
+      "id": "rice_white_raw",
+      "name": "rice, white, raw",
+      "aliases": [
+        "rice",
+        "chawal",
+        "basmati rice"
+      ],
+      "prep": "raw",
+      "per_100g": {
+        "kcal": 350.0,
+        "protein_g": 7.0,
+        "carbs_g": 78.0,
+        "fat_g": 0.6,
+        "fiber_g": 0.6
+      },
+      "source": "illustrative",
+      "unit_grams": {
+        "cup": 185.0
+      }
+    },
+    {
+      "id": "wheat_flour",
+      "name": "wheat flour (atta)",
+      "aliases": [
+        "atta",
+        "wheat flour",
+        "whole wheat flour"
+      ],
+      "prep": "raw",
+      "per_100g": {
+        "kcal": 340.0,
+        "protein_g": 12.0,
+        "carbs_g": 71.0,
+        "fat_g": 1.7,
+        "fiber_g": 11.0
+      },
+      "source": "illustrative",
+      "unit_grams": {
+        "cup": 120.0,
+        "tbsp": 8.0
+      }
+    },
+    {
+      "id": "toor_dal_raw",
+      "name": "toor dal, raw",
+      "aliases": [
+        "toor dal",
+        "arhar dal",
+        "tur dal"
+      ],
+      "prep": "raw",
+      "per_100g": {
+        "kcal": 335.0,
+        "protein_g": 22.0,
+        "carbs_g": 62.0,
+        "fat_g": 1.5,
+        "fiber_g": 15.0
+      },
+      "source": "illustrative",
+      "unit_grams": {
+        "cup": 200.0
+      }
+    },
+    {
+      "id": "moong_dal_raw",
+      "name": "moong dal, raw",
+      "aliases": [
+        "moong dal",
+        "green gram dal"
+      ],
+      "prep": "raw",
+      "per_100g": {
+        "kcal": 347.0,
+        "protein_g": 24.0,
+        "carbs_g": 60.0,
+        "fat_g": 1.2,
+        "fiber_g": 16.0
+      },
+      "source": "illustrative",
+      "unit_grams": {
+        "cup": 200.0
+      }
+    },
+    {
+      "id": "paneer",
+      "name": "paneer",
+      "aliases": [
+        "cottage cheese",
+        "indian cottage cheese"
+      ],
+      "prep": "raw",
+      "per_100g": {
+        "kcal": 265.0,
+        "protein_g": 18.0,
+        "carbs_g": 1.2,
+        "fat_g": 20.0,
+        "fiber_g": 0.0
+      },
+      "source": "illustrative"
+    },
+    {
+      "id": "potato_raw",
+      "name": "potato, raw",
+      "aliases": [
+        "potato",
+        "aloo"
+      ],
+      "prep": "raw",
+      "per_100g": {
+        "kcal": 77.0,
+        "protein_g": 2.0,
+        "carbs_g": 17.0,
+        "fat_g": 0.1,
+        "fiber_g": 2.2
+      },
+      "source": "illustrative",
+      "unit_grams": {
+        "piece": 150.0
+      }
+    },
+    {
+      "id": "onion_raw",
+      "name": "onion, raw",
+      "aliases": [
+        "onion",
+        "pyaz"
+      ],
+      "prep": "raw",
+      "per_100g": {
+        "kcal": 40.0,
+        "protein_g": 1.1,
+        "carbs_g": 9.3,
+        "fat_g": 0.1,
+        "fiber_g": 1.7
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g",
+      "unit_grams": {
+        "piece": 110.0
+      }
+    },
+    {
+      "id": "tomato_raw",
+      "name": "tomato, raw",
+      "aliases": [
+        "tomato",
+        "tamatar"
+      ],
+      "prep": "raw",
+      "per_100g": {
+        "kcal": 16.0,
+        "protein_g": 1.2,
+        "carbs_g": 3.2,
+        "fat_g": 0.2,
+        "fiber_g": 0.9
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g",
+      "unit_grams": {
+        "piece": 120.0
+      }
+    },
+    {
+      "id": "mustard_oil",
+      "name": "mustard oil",
+      "aliases": [
+        "sarson ka tel"
+      ],
+      "prep": "raw",
+      "per_100g": {
+        "kcal": 900.0,
+        "protein_g": 0.0,
+        "carbs_g": 0.0,
+        "fat_g": 100.0,
+        "fiber_g": 0.0
+      },
+      "source": "illustrative",
+      "unit_grams": {
+        "tsp": 4.5,
+        "tbsp": 13.5
+      }
+    },
+    {
+      "id": "ghee",
+      "name": "ghee",
+      "aliases": [
+        "clarified butter"
+      ],
+      "prep": "raw",
+      "per_100g": {
+        "kcal": 900.0,
+        "protein_g": 0.0,
+        "carbs_g": 0.0,
+        "fat_g": 100.0,
+        "fiber_g": 0.0
+      },
+      "source": "illustrative",
+      "unit_grams": {
+        "tsp": 4.7,
+        "tbsp": 14.0
+      }
+    },
+    {
+      "id": "turmeric_powder",
+      "name": "turmeric powder",
+      "aliases": [
+        "haldi",
+        "turmeric"
+      ],
+      "prep": "raw",
+      "per_100g": {
+        "kcal": 312.0,
+        "protein_g": 9.7,
+        "carbs_g": 67.0,
+        "fat_g": 3.3,
+        "fiber_g": 22.7
+      },
+      "source": "illustrative",
+      "unit_grams": {
+        "tsp": 3.0,
+        "tbsp": 9.0
+      }
+    },
+    {
+      "id": "cumin_seeds",
+      "name": "cumin seeds",
+      "aliases": [
+        "jeera",
+        "cumin"
+      ],
+      "prep": "raw",
+      "per_100g": {
+        "kcal": 375.0,
+        "protein_g": 18.0,
+        "carbs_g": 44.0,
+        "fat_g": 22.0,
+        "fiber_g": 10.5
+      },
+      "source": "illustrative",
+      "unit_grams": {
+        "tsp": 2.1,
+        "tbsp": 6.0
+      }
+    },
+    {
+      "id": "garam_masala",
+      "name": "garam masala",
+      "aliases": [
+        "garam masala powder"
+      ],
+      "prep": "raw",
+      "per_100g": {
+        "kcal": 379.0,
+        "protein_g": 15.0,
+        "carbs_g": 45.0,
+        "fat_g": 15.0,
+        "fiber_g": 33.0
+      },
+      "source": "illustrative",
+      "unit_grams": {
+        "tsp": 2.3,
+        "tbsp": 7.0
+      }
+    },
+    {
+      "id": "milk_whole",
+      "name": "milk, whole",
+      "aliases": [
+        "milk",
+        "doodh",
+        "full cream milk"
+      ],
+      "prep": "raw",
+      "per_100g": {
+        "kcal": 61.0,
+        "protein_g": 3.2,
+        "carbs_g": 4.8,
+        "fat_g": 3.3,
+        "fiber_g": 0.0
+      },
+      "source": "illustrative",
+      "unit_grams": {
+        "cup": 245.0,
+        "tbsp": 15.0,
+        "tsp": 5.0
+      }
+    },
+    {
+      "id": "chickpeas_raw",
+      "name": "chickpeas, raw",
+      "aliases": [
+        "chana",
+        "kabuli chana",
+        "chickpeas"
+      ],
+      "prep": "raw",
+      "per_100g": {
+        "kcal": 364.0,
+        "protein_g": 19.0,
+        "carbs_g": 61.0,
+        "fat_g": 6.0,
+        "fiber_g": 17.0
+      },
+      "source": "illustrative",
+      "unit_grams": {
+        "cup": 200.0
+      }
+    },
+    {
+      "id": "asparagus_cooked",
+      "name": "asparagus cooked",
+      "aliases": [],
+      "prep": "cooked",
+      "per_100g": {
+        "kcal": 22.0,
+        "protein_g": 2.4,
+        "carbs_g": 4.1,
+        "fat_g": 0.2,
+        "fiber_g": 2.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "avocados",
+      "name": "avocados",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 160.0,
+        "protein_g": 2.0,
+        "carbs_g": 8.5,
+        "fat_g": 15.0,
+        "fiber_g": 6.7
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "bananas",
+      "name": "bananas",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 89.0,
+        "protein_g": 1.1,
+        "carbs_g": 23.0,
+        "fat_g": 0.3,
+        "fiber_g": 2.6
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "bagels_made_in_wheat",
+      "name": "bagels made in wheat",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 250.0,
+        "protein_g": 10.0,
+        "carbs_g": 49.0,
+        "fat_g": 1.5,
+        "fiber_g": 4.1
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "berries",
+      "name": "berries",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 349.0,
+        "protein_g": 14.0,
+        "carbs_g": 77.0,
+        "fat_g": 0.4,
+        "fiber_g": 13.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "broccoli",
+      "name": "broccoli",
+      "aliases": [
+        "brocolli"
+      ],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 25.0,
+        "protein_g": 3.8,
+        "carbs_g": 3.1,
+        "fat_g": 0.5,
+        "fiber_g": 2.8
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "brown_rice",
+      "name": "brown rice",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 362.0,
+        "protein_g": 7.5,
+        "carbs_g": 76.0,
+        "fat_g": 2.7,
+        "fiber_g": 3.4
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "cauliflower",
+      "name": "cauliflower",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 32.0,
+        "protein_g": 3.0,
+        "carbs_g": 6.3,
+        "fat_g": 0.3,
+        "fiber_g": 3.3
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "american_cheese",
+      "name": "american cheese",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 331.0,
+        "protein_g": 20.0,
+        "carbs_g": 8.3,
+        "fat_g": 24.0,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "coffee",
+      "name": "coffee",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 2.0,
+        "protein_g": 0.3,
+        "carbs_g": 0.2,
+        "fat_g": 0.0,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "corn",
+      "name": "corn",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 97.0,
+        "protein_g": 3.3,
+        "carbs_g": 22.0,
+        "fat_g": 1.4,
+        "fiber_g": 2.7
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "dark_chocolates",
+      "name": "dark chocolates",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 556.0,
+        "protein_g": 5.5,
+        "carbs_g": 60.0,
+        "fat_g": 32.0,
+        "fiber_g": 6.5
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "grapes",
+      "name": "grapes",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 93.0,
+        "protein_g": 5.6,
+        "carbs_g": 17.0,
+        "fat_g": 2.1,
+        "fiber_g": 11.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "milk_food_csv_type_not_stated",
+      "name": "milk (food.csv, type not stated)",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 97.0,
+        "protein_g": 3.8,
+        "carbs_g": 5.2,
+        "fat_g": 6.9,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "cashew_nuts",
+      "name": "cashew nuts",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 553.0,
+        "protein_g": 18.0,
+        "carbs_g": 30.0,
+        "fat_g": 44.0,
+        "fiber_g": 3.3
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "orange",
+      "name": "orange",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 97.0,
+        "protein_g": 1.5,
+        "carbs_g": 25.0,
+        "fat_g": 0.2,
+        "fiber_g": 11.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "pasta_canned_with_tomato_sauce",
+      "name": "pasta canned with tomato sauce",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 71.0,
+        "protein_g": 2.2,
+        "carbs_g": 14.0,
+        "fat_g": 0.7,
+        "fiber_g": 0.9
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "pears",
+      "name": "pears",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 57.0,
+        "protein_g": 0.4,
+        "carbs_g": 15.0,
+        "fat_g": 0.1,
+        "fiber_g": 3.1
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "peas",
+      "name": "peas",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 81.0,
+        "protein_g": 5.4,
+        "carbs_g": 14.0,
+        "fat_g": 0.4,
+        "fiber_g": 5.7
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "protein_powder",
+      "name": "protein powder",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 411.0,
+        "protein_g": 46.0,
+        "carbs_g": 19.0,
+        "fat_g": 17.0,
+        "fiber_g": 7.1
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "pumpkin",
+      "name": "pumpkin",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 18.0,
+        "protein_g": 0.7,
+        "carbs_g": 4.3,
+        "fat_g": 0.1,
+        "fiber_g": 1.1
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "tuna_salad",
+      "name": "tuna salad",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 187.0,
+        "protein_g": 16.0,
+        "carbs_g": 9.4,
+        "fat_g": 9.3,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "tuna_fish",
+      "name": "tuna fish",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 184.0,
+        "protein_g": 30.0,
+        "carbs_g": 0.0,
+        "fat_g": 6.3,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "pepperoni_pizza",
+      "name": "pepperoni pizza",
+      "aliases": [
+        "peproni pizza"
+      ],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 298.0,
+        "protein_g": 12.0,
+        "carbs_g": 30.0,
+        "fat_g": 14.0,
+        "fiber_g": 1.8
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "cheese_pizza",
+      "name": "cheese pizza",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 276.0,
+        "protein_g": 11.0,
+        "carbs_g": 33.0,
+        "fat_g": 11.0,
+        "fiber_g": 2.1
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "french_fries",
+      "name": "french fries",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 289.0,
+        "protein_g": 3.5,
+        "carbs_g": 37.0,
+        "fat_g": 14.0,
+        "fiber_g": 3.9
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "chicken_burger",
+      "name": "chicken burger",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 292.0,
+        "protein_g": 18.0,
+        "carbs_g": 20.0,
+        "fat_g": 15.0,
+        "fiber_g": 1.3
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "cheese_burger",
+      "name": "cheese burger",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 256.0,
+        "protein_g": 13.0,
+        "carbs_g": 25.0,
+        "fat_g": 12.0,
+        "fiber_g": 1.4
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "chicken_sandwich",
+      "name": "chicken sandwich",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 257.0,
+        "protein_g": 15.0,
+        "carbs_g": 23.0,
+        "fat_g": 12.0,
+        "fiber_g": 1.2
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "sugar_doughnuts",
+      "name": "sugar doughnuts",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 426.0,
+        "protein_g": 5.2,
+        "carbs_g": 51.0,
+        "fat_g": 23.0,
+        "fiber_g": 1.5
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "chocolate_doughnuts",
+      "name": "chocolate doughnuts",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 452.0,
+        "protein_g": 4.9,
+        "carbs_g": 51.0,
+        "fat_g": 25.0,
+        "fiber_g": 1.9
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "pop_corn_caramel",
+      "name": "pop corn - caramel",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 381.0,
+        "protein_g": 2.0,
+        "carbs_g": 90.0,
+        "fat_g": 1.4,
+        "fiber_g": 2.5
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "popcorn",
+      "name": "popcorn",
+      "aliases": [
+        "pop corn"
+      ],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 429.0,
+        "protein_g": 13.0,
+        "carbs_g": 73.0,
+        "fat_g": 9.5,
+        "fiber_g": 14.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "dosa",
+      "name": "dosa",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 168.0,
+        "protein_g": 4.5,
+        "carbs_g": 29.0,
+        "fat_g": 3.7,
+        "fiber_g": 0.9
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "idli",
+      "name": "idli",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 156.0,
+        "protein_g": 5.0,
+        "carbs_g": 30.2,
+        "fat_g": 1.7,
+        "fiber_g": 2.1
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "poha",
+      "name": "poha",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 130.0,
+        "protein_g": 2.6,
+        "carbs_g": 26.9,
+        "fat_g": 1.5,
+        "fiber_g": 1.1
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "chapati",
+      "name": "chapati",
+      "aliases": [
+        "chappati",
+        "roti"
+      ],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 297.0,
+        "protein_g": 11.0,
+        "carbs_g": 46.0,
+        "fat_g": 7.5,
+        "fiber_g": 4.9
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "yogurt",
+      "name": "yogurt",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 60.0,
+        "protein_g": 3.1,
+        "carbs_g": 7.0,
+        "fat_g": 4.0,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "brownie",
+      "name": "brownie",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 407.0,
+        "protein_g": 4.4,
+        "carbs_g": 84.0,
+        "fat_g": 6.2,
+        "fiber_g": 2.9
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "noodles",
+      "name": "noodles",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 108.0,
+        "protein_g": 1.8,
+        "carbs_g": 24.0,
+        "fat_g": 0.2,
+        "fiber_g": 1.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "uttapam",
+      "name": "uttapam",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 188.0,
+        "protein_g": 4.4,
+        "carbs_g": 26.4,
+        "fat_g": 7.2,
+        "fiber_g": 2.2
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "pav_bhaji",
+      "name": "pav bhaji",
+      "aliases": [
+        "bhaji pav"
+      ],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 151.0,
+        "protein_g": 9.0,
+        "carbs_g": 29.3,
+        "fat_g": 2.4,
+        "fiber_g": 1.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "dal_makhani",
+      "name": "dal makhani",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 109.0,
+        "protein_g": 2.1,
+        "carbs_g": 6.3,
+        "fat_g": 8.5,
+        "fiber_g": 1.5
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "almonds",
+      "name": "almonds",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 579.0,
+        "protein_g": 21.0,
+        "carbs_g": 22.0,
+        "fat_g": 50.0,
+        "fiber_g": 13.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "mushrooms",
+      "name": "mushrooms",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 22.0,
+        "protein_g": 3.1,
+        "carbs_g": 3.3,
+        "fat_g": 0.3,
+        "fiber_g": 1.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "egg_yolk_cooked",
+      "name": "egg yolk cooked",
+      "aliases": [],
+      "prep": "cooked",
+      "per_100g": {
+        "kcal": 196.0,
+        "protein_g": 14.0,
+        "carbs_g": 0.8,
+        "fat_g": 15.0,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "sweet_potatoes_cooked",
+      "name": "sweet potatoes cooked",
+      "aliases": [],
+      "prep": "cooked",
+      "per_100g": {
+        "kcal": 76.0,
+        "protein_g": 1.4,
+        "carbs_g": 18.0,
+        "fat_g": 0.1,
+        "fiber_g": 2.5
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "boiled_potatoes",
+      "name": "boiled potatoes",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 87.0,
+        "protein_g": 1.9,
+        "carbs_g": 20.0,
+        "fat_g": 0.1,
+        "fiber_g": 2.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "white_rice",
+      "name": "white rice",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 360.0,
+        "protein_g": 6.6,
+        "carbs_g": 79.0,
+        "fat_g": 0.6,
+        "fiber_g": 1.4
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "orange_juice",
+      "name": "orange juice",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 45.0,
+        "protein_g": 0.7,
+        "carbs_g": 10.0,
+        "fat_g": 0.2,
+        "fiber_g": 0.2
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "greek_yogurt_plain",
+      "name": "greek yogurt plain",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 73.0,
+        "protein_g": 10.0,
+        "carbs_g": 3.9,
+        "fat_g": 1.9,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "oat_bran_cooked",
+      "name": "oat bran cooked",
+      "aliases": [],
+      "prep": "cooked",
+      "per_100g": {
+        "kcal": 40.0,
+        "protein_g": 3.2,
+        "carbs_g": 11.0,
+        "fat_g": 0.9,
+        "fiber_g": 2.6
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "green_tea",
+      "name": "green tea",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 1.0,
+        "protein_g": 0.2,
+        "carbs_g": 0.0,
+        "fat_g": 0.0,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "chia_seeds",
+      "name": "chia seeds",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 486.0,
+        "protein_g": 17.0,
+        "carbs_g": 42.0,
+        "fat_g": 31.0,
+        "fiber_g": 34.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "cottage_cheese_with_vegetables",
+      "name": "cottage cheese with vegetables",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 95.0,
+        "protein_g": 11.0,
+        "carbs_g": 3.0,
+        "fat_g": 4.2,
+        "fiber_g": 0.1
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "salmon",
+      "name": "salmon",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 127.0,
+        "protein_g": 21.0,
+        "carbs_g": 0.0,
+        "fat_g": 4.4,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "cereals_corn_flakes",
+      "name": "cereals-corn flakes",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 384.0,
+        "protein_g": 5.9,
+        "carbs_g": 88.0,
+        "fat_g": 0.9,
+        "fiber_g": 2.7
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "beans",
+      "name": "beans",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 31.0,
+        "protein_g": 1.8,
+        "carbs_g": 7.0,
+        "fat_g": 0.2,
+        "fiber_g": 2.7
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "lentils",
+      "name": "lentils",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 101.0,
+        "protein_g": 8.8,
+        "carbs_g": 21.0,
+        "fat_g": 0.5,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "pasta_with_corn_homemade",
+      "name": "pasta with corn homemade",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 126.0,
+        "protein_g": 2.6,
+        "carbs_g": 28.0,
+        "fat_g": 0.7,
+        "fiber_g": 4.8
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "tea",
+      "name": "tea",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 1.0,
+        "protein_g": 0.0,
+        "carbs_g": 0.2,
+        "fat_g": 0.0,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "apples",
+      "name": "apples",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 52.0,
+        "protein_g": 0.3,
+        "carbs_g": 14.0,
+        "fat_g": 0.2,
+        "fiber_g": 24.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "strawberries",
+      "name": "strawberries",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 32.0,
+        "protein_g": 0.7,
+        "carbs_g": 7.7,
+        "fat_g": 0.3,
+        "fiber_g": 2.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "quinoa",
+      "name": "quinoa",
+      "aliases": [
+        "quninoa"
+      ],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 120.0,
+        "protein_g": 4.4,
+        "carbs_g": 21.0,
+        "fat_g": 1.9,
+        "fiber_g": 2.8
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "rabbit_meat",
+      "name": "rabbit meat",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 114.0,
+        "protein_g": 22.0,
+        "carbs_g": 0.0,
+        "fat_g": 2.3,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "chicken_strips",
+      "name": "chicken strips",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 295.0,
+        "protein_g": 19.0,
+        "carbs_g": 22.0,
+        "fat_g": 15.0,
+        "fiber_g": 1.1
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "steak_fries",
+      "name": "steak fries",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 255.0,
+        "protein_g": 3.3,
+        "carbs_g": 31.0,
+        "fat_g": 13.0,
+        "fiber_g": 3.5
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "mexican_rice",
+      "name": "mexican rice",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 195.0,
+        "protein_g": 3.6,
+        "carbs_g": 34.0,
+        "fat_g": 4.9,
+        "fiber_g": 1.1
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "fried_shrimp",
+      "name": "fried shrimp",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 319.0,
+        "protein_g": 14.0,
+        "carbs_g": 21.0,
+        "fat_g": 20.0,
+        "fiber_g": 1.5
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "spaghetti_and_meatballs",
+      "name": "spaghetti and meatballs",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 170.0,
+        "protein_g": 7.8,
+        "carbs_g": 16.0,
+        "fat_g": 8.5,
+        "fiber_g": 1.5
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "macaroni_and_cheese",
+      "name": "macaroni and cheese",
+      "aliases": [
+        "macroni n cheese"
+      ],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 194.0,
+        "protein_g": 6.5,
+        "carbs_g": 16.0,
+        "fat_g": 12.0,
+        "fiber_g": 1.1
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "pork_cooked",
+      "name": "pork cooked",
+      "aliases": [],
+      "prep": "cooked",
+      "per_100g": {
+        "kcal": 297.0,
+        "protein_g": 26.0,
+        "carbs_g": 0.0,
+        "fat_g": 21.0,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "bacon_cooked",
+      "name": "bacon cooked",
+      "aliases": [],
+      "prep": "cooked",
+      "per_100g": {
+        "kcal": 146.0,
+        "protein_g": 28.0,
+        "carbs_g": 1.8,
+        "fat_g": 2.8,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "nachos",
+      "name": "nachos",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 350.0,
+        "protein_g": 4.3,
+        "carbs_g": 35.0,
+        "fat_g": 22.0,
+        "fiber_g": 3.2
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "chicken_popcorn",
+      "name": "chicken popcorn",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 351.0,
+        "protein_g": 18.0,
+        "carbs_g": 21.0,
+        "fat_g": 22.0,
+        "fiber_g": 1.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "turkey_cooked",
+      "name": "turkey cooked",
+      "aliases": [],
+      "prep": "cooked",
+      "per_100g": {
+        "kcal": 203.0,
+        "protein_g": 27.0,
+        "carbs_g": 0.0,
+        "fat_g": 10.0,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "oyster_cooked",
+      "name": "oyster cooked",
+      "aliases": [],
+      "prep": "cooked",
+      "per_100g": {
+        "kcal": 159.0,
+        "protein_g": 29.0,
+        "carbs_g": 0.0,
+        "fat_g": 4.0,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "beef_sticks",
+      "name": "beef sticks",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 550.0,
+        "protein_g": 22.0,
+        "carbs_g": 5.4,
+        "fat_g": 50.0,
+        "fiber_g": 0.0
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "banana_chips",
+      "name": "banana chips",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 519.0,
+        "protein_g": 2.3,
+        "carbs_g": 58.0,
+        "fat_g": 34.0,
+        "fiber_g": 7.7
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "honey",
+      "name": "honey",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 304.0,
+        "protein_g": 0.3,
+        "carbs_g": 82.0,
+        "fat_g": 0.0,
+        "fiber_g": 0.2
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "chocolate_icecream",
+      "name": "chocolate icecream",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 216.0,
+        "protein_g": 3.8,
+        "carbs_g": 28.0,
+        "fat_g": 11.0,
+        "fiber_g": 1.2
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "vanilla_ice_cream",
+      "name": "vanilla ice cream",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 207.0,
+        "protein_g": 3.5,
+        "carbs_g": 24.0,
+        "fat_g": 11.0,
+        "fiber_g": 0.7
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "strawberry_icecream",
+      "name": "strawberry icecream",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 192.0,
+        "protein_g": 3.2,
+        "carbs_g": 28.0,
+        "fat_g": 8.4,
+        "fiber_g": 0.9
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "marshmallows",
+      "name": "marshmallows",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 318.0,
+        "protein_g": 1.8,
+        "carbs_g": 81.0,
+        "fat_g": 0.2,
+        "fiber_g": 0.1
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "chocolate_milk",
+      "name": "chocolate milk",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 535.0,
+        "protein_g": 7.7,
+        "carbs_g": 59.0,
+        "fat_g": 30.0,
+        "fiber_g": 3.4
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    },
+    {
+      "id": "rice_pudding",
+      "name": "rice pudding",
+      "aliases": [],
+      "prep": "unspecified",
+      "per_100g": {
+        "kcal": 376.0,
+        "protein_g": 2.7,
+        "carbs_g": 91.0,
+        "fat_g": 0.1,
+        "fiber_g": 0.7
+      },
+      "source": "food.csv from a Kaggle dataset (title, author and license not yet recorded); per 100 g"
+    }
+  ]
+}

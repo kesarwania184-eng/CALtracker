@@ -1,0 +1,16 @@
+id,name,aliases,prep,kcal,protein_g,carbs_g,fat_g,fiber_g,unit_grams,source
+rice_white_raw,"rice, white, raw",rice;chawal;basmati rice,raw,350,7.0,78.0,0.6,0.6,cup:185,illustrative
+wheat_flour,wheat flour (atta),atta;wheat flour;whole wheat flour,raw,340,12.0,71.0,1.7,11.0,cup:120;tbsp:8,illustrative
+toor_dal_raw,"toor dal, raw",toor dal;arhar dal;tur dal,raw,335,22.0,62.0,1.5,15.0,cup:200,illustrative
+moong_dal_raw,"moong dal, raw",moong dal;green gram dal,raw,347,24.0,60.0,1.2,16.0,cup:200,illustrative
+paneer,paneer,cottage cheese;indian cottage cheese,raw,265,18.0,1.2,20.0,0.0,,illustrative
+potato_raw,"potato, raw",potato;aloo,raw,77,2.0,17.0,0.1,2.2,piece:150,illustrative
+onion_raw,"onion, raw",onion;pyaz,raw,40,1.1,9.3,0.1,1.7,piece:110,illustrative
+tomato_raw,"tomato, raw",tomato;tamatar,raw,18,0.9,3.9,0.2,1.2,piece:120,illustrative
+mustard_oil,mustard oil,sarson ka tel,raw,900,0.0,0.0,100.0,0.0,tsp:4.5;tbsp:13.5,illustrative
+ghee,ghee,clarified butter,raw,900,0.0,0.0,100.0,0.0,tsp:4.7;tbsp:14,illustrative
+turmeric_powder,turmeric powder,haldi;turmeric,raw,312,9.7,67.0,3.3,22.7,tsp:3;tbsp:9,illustrative
+cumin_seeds,cumin seeds,jeera;cumin,raw,375,18.0,44.0,22.0,10.5,tsp:2.1;tbsp:6,illustrative
+garam_masala,garam masala,garam masala powder,raw,379,15.0,45.0,15.0,33.0,tsp:2.3;tbsp:7,illustrative
+milk_whole,"milk, whole",milk;doodh;full cream milk,raw,61,3.2,4.8,3.3,0.0,cup:245;tbsp:15;tsp:5,illustrative
+chickpeas_raw,"chickpeas, raw",chana;kabuli chana;chickpeas,raw,364,19.0,61.0,6.0,17.0,cup:200,illustrative

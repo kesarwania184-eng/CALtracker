@@ -1,0 +1,143 @@
+# NutraFuel Product Requirements Document
+
+**Status:** Draft  |  **Version:** 0.2  |  **Updated:** 28 October 2026
+
+## 1. Product summary
+
+NutraFuel helps people estimate nutrition for home-cooked meals, with an initial focus on Indian ingredients. Users enter ingredients and amounts or paste a recipe. The app identifies supported foods, calculates nutrition from a reference dataset, and presents recipe totals and per-serving estimates.
+
+**Trust rule:** AI can interpret recipe text, but it cannot provide calories, macros, or other nutrition values. The backend calculates all nutrition deterministically from versioned reference data. Parsed ingredients are editable before calculation.
+
+## 2. Problem and users
+
+Recipe language, regional names, varying quantities, and serving sizes make nutrition hard to estimate consistently. Manual calculations take time, while unsupported automated estimates can hide their assumptions.
+
+- **Primary user — home cook:** wants a practical estimate for a meal they prepare and an easy way to correct ingredient matches or amounts.
+- **Secondary user — nutrition-conscious eater:** wants to compare meals and understand the estimate's coverage and limitations.
+- **Future users — dietitians and food creators:** may need saved, repeatable, shareable calculations; they are not the initial focus.
+
+## 3. Goals and boundaries
+
+### MVP goals
+
+- Enter a recipe name, serving count, ingredients, and gram amounts.
+- Optionally parse pasted recipe text into editable ingredient candidates.
+- Recognize common Indian ingredient names and reviewed aliases.
+- Calculate energy, protein, carbohydrates, fat, and fiber per ingredient, per recipe, and per serving.
+- Clearly identify unsupported ingredients and exclude them from totals without treating them as zero.
+- Provide a responsive, accessible web app, documented local setup, API, starter data, and automated tests.
+- Prepare a PostgreSQL data model for later persistence.
+
+### Out of scope
+
+No user accounts, saved recipes, cross-device sync, subscriptions, social features, barcode or image recognition, voice input, grocery ordering, personalized targets, disease-specific advice, medical diagnosis, allergen guarantees, or unsupported health claims. The MVP does not promise comprehensive food coverage or micronutrients beyond the listed set.
+
+## 4. Main user flow
+
+1. User starts a recipe by entering ingredients manually or pasting recipe text.
+2. The parser returns ingredient names, quantities, units, and preparation notes when available. Parsing may use an AI provider, but must also have a documented no-credential fallback for supported simple formats.
+3. User reviews and edits candidates, enters serving count, and sees unresolved ingredients.
+4. User requests analysis. The backend resolves known aliases and calculates from the active reference dataset.
+5. Results show per-serving and whole-recipe nutrition, ingredient contributions, matches and exclusions, and estimate limitations.
+6. User edits inputs and recalculates. Recipe data remain ephemeral in the MVP.
+
+## 5. Product requirements
+
+### Recipe entry and parsing
+
+- Recipe name is optional; serving count must be a positive integer. A recipe needs at least one ingredient.
+- Each ingredient has a name, quantity, and unit; an optional preparation note can distinguish forms such as raw, cooked, or drained.
+- Grams are the calculation basis. Convert household units only where ingredient-specific conversions are documented; otherwise request grams or mark the quantity unresolved.
+- Users can add, remove, and edit all parsed or manually entered ingredients before analysis.
+- Parsing returns structured candidates and ambiguity/unmatched details. It never returns nutrition values or health claims.
+- Validate parser output and user input on the server. Parsing failure must not block manual entry.
+
+### Ingredient matching and nutrition
+
+- Normalize case and whitespace and resolve only canonical names and reviewed aliases. Do not silently use risky fuzzy matches; ambiguous inputs require user choice or remain unresolved.
+- Store nutrition as values per 100 g with canonical name, aliases, preparation state, source/provenance, dataset version, and update date.
+- For each matched ingredient, calculate `reference value × grams ÷ 100`; sum ingredient values for recipe totals and divide totals by servings.
+- Keep intermediate values unrounded; return one decimal place for display in the MVP.
+- Return ingredient contributions, recipe totals, per-serving values, serving count, dataset/calculation version, and match coverage.
+- Preserve unresolved ingredients in the response and explain that they are excluded. Do not present incomplete totals as complete.
+- Label results as estimates. The starter dataset is illustrative and must not be described as a verified national database. Production data require a reviewed source and appropriate licensing.
+
+### Results and experience
+
+- Show kcal, protein, carbohydrate, fat, and fiber per serving and for the full recipe.
+- Include a clear empty state, loading state, actionable validation/API errors, and visible warnings for excluded foods.
+- Use plain language and an approachable, food-focused visual style; avoid clinical or guilt-oriented messaging.
+- Support desktop and mobile layouts. Target WCAG 2.2 AA: semantic markup, keyboard access, visible focus, adequate contrast, labeled fields, and announced result/status updates. Do not communicate status through color alone.
+
+## 6. Technical requirements
+
+### Application stack
+
+- **Frontend:** React + TypeScript single-page application, built with Vite. It owns recipe editing, parse review, client-side usability checks, and result display. It must not calculate authoritative nutrition values.
+- **Backend:** Python 3.11+ and FastAPI, with Pydantic request/response validation. Keep API routes, parsing, name resolution, calculation, and data access in separable modules. The calculation function should be pure and independently testable.
+- **Database:** PostgreSQL 15+ is the target persistent store. The MVP must run locally without PostgreSQL, using bundled JSON reference data and ephemeral recipe inputs. Include SQL migrations or equivalent schema definitions for the PostgreSQL-ready model.
+- **Local tools:** Node.js 20+, npm, Python virtual environment, and documented install/run/test commands.
+
+### Data model
+
+- **IngredientReference:** ID, canonical name, aliases, per-100 g nutrient values, preparation state, source/provenance, dataset version, and timestamps.
+- **Recipe:** ID, optional owner for future accounts, name, serving count, and timestamps.
+- **RecipeIngredient:** recipe ID, ingredient reference or unresolved text, original quantity/unit, normalized grams where known, preparation note, and position.
+- **AnalysisSnapshot (future):** recipe revision, data/calculation versions, totals, coverage, and timestamp for reproducible saved results.
+
+### API interfaces
+
+Use typed JSON schemas and a stable `/api/v1` prefix before public release. Each route validates inputs and returns explicit units and actionable errors.
+
+- `POST /recipes/parse`: accepts bounded recipe text; returns candidate ingredient names, quantities/units, preparation notes, ambiguity/unmatched details, and parser metadata. Response contains no nutrition fields.
+- `POST /recipes/analyze`: accepts a reviewed recipe; returns canonical matches, ingredient contributions, totals, per-serving values, coverage, versions, and limitations.
+- `GET /ingredients/search?q=...`: searches canonical names and aliases for manual ingredient selection.
+- `GET /health`: reports service health/version without infrastructure secrets.
+
+### AI, privacy, and security
+
+- Put parsing behind a provider-neutral server-side interface. Keep credentials out of browser code. The app must work when the provider is unavailable or unconfigured.
+- Enforce text length, ingredient count, quantity, and serving-count bounds on the server. Configure CORS by environment; production must use an allowlist.
+- Avoid logging raw pasted recipes or personal health details. Do not use recipe content for model training without explicit informed consent.
+- Before introducing accounts or recipe storage, define authorization, retention, deletion, and export behavior. Add rate limiting and abuse controls before public launch.
+- Provide non-sensitive structured errors and separate liveness/readiness checks where deployment requires them.
+
+## 7. Success measures
+
+Track privacy-conscious aggregate measures: recipe analysis completion, parser success and correction rates, ingredient match coverage, API error rate and latency, and calculation consistency. Do not set numeric targets until baseline usability and usage data exist. Do not retain raw recipe text by default for analytics.
+
+## 8. Risks and responses
+
+| Risk | Response |
+|---|---|
+| Estimates are mistaken for exact or medical advice | Label estimates, show sources and exclusions, limit precision, and exclude medical claims. |
+| Reference values do not match the food's preparation or brand | Track preparation state and provenance; expose limitations; expand through reviewed data updates. |
+| Parser invents or misreads an amount or ingredient | Validate structured output, allow user review, preserve manual entry, and keep nutrition calculation deterministic. |
+| Household conversions are inaccurate | Prefer grams; only support tested, ingredient-specific conversions. |
+| Aliases select the wrong food | Use reviewed exact aliases and leave uncertain matches unresolved. |
+| Unknown foods make totals misleading | Preserve exclusions and show coverage prominently. |
+| Persistence creates privacy/security risk | Keep MVP recipes ephemeral; define controls before accounts or storage. |
+
+## 9. Delivery phases
+
+- **Foundation:** this PRD, React/TypeScript and FastAPI scaffold, deterministic calculation module, illustrative data, parsing boundary, tests, local instructions, and PostgreSQL schema draft.
+- **Usable analyzer:** complete recipe editing and parse review, ingredient search, coverage and whole-recipe results, responsive/accessibility polish, and sourced/licensed reference data. Wire PostgreSQL if persistence becomes part of the release.
+- **Recipe library:** accounts, secure save/edit/delete, versioned analysis snapshots, export, and privacy controls. Add a production AI parser only after quality and privacy evaluation.
+- **Expansion:** broaden ingredient/preparation coverage and consider recipe import or additional nutrients based on user demand and data rights.
+
+## 10. MVP acceptance criteria
+
+1. Users can enter and edit ingredients, gram amounts, and servings on desktop and mobile.
+2. Supported pasted text produces editable candidates; manual entry works without an AI provider.
+3. No AI/parser output can affect nutrition values; all values come from backend reference data and deterministic calculations.
+4. The API returns ingredient-level, whole-recipe, and per-serving values with explicit units and versions.
+5. Unknown ingredients remain visible, are excluded from totals, and are clearly disclosed.
+6. Identical inputs and data/calculation versions produce identical outputs.
+7. Invalid or oversized inputs produce actionable validation errors.
+8. Tests cover scaling, serving division, aliases, unknown foods, parsing restrictions, and API validation.
+9. A developer can follow the documented instructions to run frontend, backend, and tests locally without PostgreSQL or AI credentials.
+10. Documentation explains data provenance limits, the AI boundary, and the absence of MVP persistence.
+
+## 11. Product defaults and open decisions
+
+Defaults for the foundation: NutraFuel spelling; India-focused vocabulary; grams as the basis; no accounts or saved recipes; provider-neutral optional parser with a no-AI fallback; illustrative starter data; no medical claims. Before public launch, the product owner must select a production nutrition source/license, confirm preparation-state coverage, decide which household units are essential, and set initial success targets after user research.
